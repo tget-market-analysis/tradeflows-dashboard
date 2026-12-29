@@ -6,7 +6,6 @@ st.set_page_config(
     layout="wide"
 )
 
-# st.title("Trade Flows Dashboard")
 st.markdown("<h3 style='margin-bottom:5px'>Trade Flows Dashboard</h3>", unsafe_allow_html=True)
 
 powerbi_url = (
